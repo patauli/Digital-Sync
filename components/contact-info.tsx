@@ -166,7 +166,7 @@ export function ContactInfo() {
               <h3 className="font-semibold mb-4">Quick Quote via WhatsApp</h3>
               <div className="inline-block p-4 bg-muted rounded-lg mb-4">
                 <Image
-                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/wa.link_6xlsy9-ObVhawVp88iogz12rcpI4vHDSreeIz.png"
+                  src="/images/design-mode/wa.link_6xlsy9.png"
                   alt="WhatsApp QR Code for Quick Quotes"
                   width={150}
                   height={150}

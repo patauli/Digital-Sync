@@ -196,7 +196,7 @@ export function AIChatbot() {
           <div className="flex items-center justify-between p-4 border-b bg-primary text-primary-foreground rounded-t-2xl">
             <div className="flex items-center space-x-3">
               <Avatar className="h-8 w-8">
-                <AvatarImage src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/blob-ikDPyPwuZcqfPOLvrxvnUrKuvCAhgs.png" />
+                <AvatarImage src="/images/design-mode/blob.png" />
                 <AvatarFallback>
                   <Bot className="h-4 w-4" />
                 </AvatarFallback>

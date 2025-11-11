@@ -4,15 +4,23 @@ import { Suspense, useRef, useState, useEffect } from "react"
 import { Canvas, useFrame, useLoader } from "@react-three/fiber"
 import { OrbitControls, Html, Environment } from "@react-three/drei"
 import { TextureLoader } from "three"
-import type * as THREE from "three"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { X, Users, MapPin, Globe } from "lucide-react"
-// import EarthGlobe from "lucide-react/dist/icons/Globe"
+
+if (typeof window !== "undefined") {
+  const originalWarn = console.warn
+  console.warn = (...args: any[]) => {
+    if (args[0]?.includes?.("Multiple instances of Three.js")) {
+      return
+    }
+    originalWarn(...args)
+  }
+}
 
 // Globe component
 function EarthGlobeComponent({ onRegionClick }: { onRegionClick: (region: any) => void }) {
-  const meshRef = useRef<THREE.Mesh>(null)
+  const meshRef = useRef<any>(null)
   const [hovered, setHovered] = useState(false)
 
   // Load earth texture

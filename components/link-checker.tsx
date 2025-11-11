@@ -8,7 +8,8 @@ interface LinkCheckerProps {
 
 export function LinkChecker({ children }: LinkCheckerProps) {
   React.useEffect(() => {
-    if (process.env.NODE_ENV !== "development") return
+    const isDevelopment = typeof window !== "undefined" && window.location.hostname === "localhost"
+    if (!isDevelopment) return
 
     const checkLinks = () => {
       try {

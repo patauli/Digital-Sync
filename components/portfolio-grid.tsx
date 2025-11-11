@@ -6,6 +6,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { ExternalLink, TrendingUp, Users, ShoppingCart } from "lucide-react"
 import Link from "next/link"
+import Image from "next/image"
 
 const categories = ["All", "Web Design", "E-commerce", "SEO", "Social Media", "Branding"]
 
@@ -174,9 +175,11 @@ export function PortfolioGrid() {
           {filteredProjects.map((project) => (
             <Card key={project.id} className="group hover:shadow-xl transition-all duration-300 overflow-hidden">
               <div className="relative overflow-hidden">
-                <img
+                <Image
                   src={project.image || "/placeholder.svg"}
                   alt={project.title}
+                  width={400}
+                  height={192}
                   className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
                 />
                 <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">

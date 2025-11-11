@@ -40,7 +40,7 @@ export function CTASection() {
                 <p className="text-primary-foreground/80">Scan the QR code for instant quotes</p>
                 <div className="inline-block p-4 bg-background rounded-lg">
                   <Image
-                    src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/wa.link_6xlsy9-ObVhawVp88iogz12rcpI4vHDSreeIz.png"
+                    src="/images/design-mode/wa.link_6xlsy9.png"
                     alt="WhatsApp QR Code for Quick Quotes"
                     width={200}
                     height={200}

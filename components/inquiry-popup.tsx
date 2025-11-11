@@ -99,7 +99,7 @@ export function InquiryPopup({ isOpen, onClose, trigger = "manual" }: InquiryPop
           <div className="flex items-center space-x-4">
             <div className="h-12 w-12 relative">
               <Image
-                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/blob-ikDPyPwuZcqfPOLvrxvnUrKuvCAhgs.png"
+                src="/images/design-mode/blob.png"
                 alt="BicriSales Logo"
                 width={48}
                 height={48}

@@ -77,7 +77,7 @@ export function Navigation() {
             <Link href="/" className="flex items-center space-x-3 touch-target">
               <div className="h-10 w-10 relative">
                 <Image
-                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/blob-ikDPyPwuZcqfPOLvrxvnUrKuvCAhgs.png"
+                  src="/images/design-mode/blob.png"
                   alt="BicriSales Logo - Digital Marketing Experts"
                   width={40}
                   height={40}
