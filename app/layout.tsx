@@ -1,7 +1,6 @@
 import type React from "react"
 import type { Metadata } from "next"
 import { Inter, Poppins } from "next/font/google"
-import Script from "next/script"
 import { ThemeProvider } from "@/components/theme-provider"
 import { AIChatbot } from "@/components/ai-chatbot"
 import { ErrorBoundary } from "@/components/error-boundary"
@@ -111,6 +110,35 @@ export const metadata: Metadata = {
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
   },
   manifest: "/manifest.json",
+  other: {
+    "schema:Organization": JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      name: "BicriSales",
+      description: "Professional digital marketing and sales solutions to grow your business",
+      url: "https://bicrisales.com",
+      logo: "https://bicrisales.com/logo.png",
+      contactPoint: {
+        "@type": "ContactPoint",
+        telephone: "+919315426370",
+        contactType: "customer service",
+        email: "info@bicrisales.com",
+      },
+      sameAs: ["https://x.com/Vshwax", "https://wa.link/6xlsy9"],
+      address: {
+        "@type": "PostalAddress",
+        addressCountry: "IN",
+      },
+      service: [
+        "Digital Marketing",
+        "Web Design",
+        "SEO Services",
+        "Social Media Marketing",
+        "PPC Advertising",
+        "CRM Implementation",
+      ],
+    }),
+  },
     generator: 'v0.app'
 }
 
@@ -137,45 +165,7 @@ export default function RootLayout({
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/manifest.json" />
 
-        {/* Schema.org structured data */}
-        <Script
-          id="schema-org"
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Organization",
-              name: "BicriSales",
-              description: "Professional digital marketing and sales solutions to grow your business",
-              url: "https://bicrisales.com",
-              logo: "https://bicrisales.com/logo.png",
-              contactPoint: {
-                "@type": "ContactPoint",
-                telephone: "+919315426370",
-                contactType: "customer service",
-                email: "info@bicrisales.com",
-              },
-              founder: {
-                "@type": "Person",
-                name: "Vishwajeet",
-              },
-              sameAs: ["https://x.com/Vshwax", "https://wa.link/6xlsy9"],
-              address: {
-                "@type": "PostalAddress",
-                addressCountry: "IN",
-              },
-              service: [
-                "Digital Marketing",
-                "Web Design",
-                "SEO Services",
-                "Social Media Marketing",
-                "PPC Advertising",
-                "CRM Implementation",
-              ],
-            }),
-          }}
-          strategy="afterInteractive"
-        />
+
 
         <style>{`
 html {
