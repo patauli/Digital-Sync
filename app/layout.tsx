@@ -1,6 +1,7 @@
 import type React from "react"
 import type { Metadata } from "next"
 import { Inter, Poppins } from "next/font/google"
+import Script from "next/script"
 import { ThemeProvider } from "@/components/theme-provider"
 import { AIChatbot } from "@/components/ai-chatbot"
 import { ErrorBoundary } from "@/components/error-boundary"
@@ -137,7 +138,8 @@ export default function RootLayout({
         <link rel="manifest" href="/manifest.json" />
 
         {/* Schema.org structured data */}
-        <script
+        <Script
+          id="schema-org"
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
@@ -172,6 +174,7 @@ export default function RootLayout({
               ],
             }),
           }}
+          strategy="afterInteractive"
         />
 
         <style>{`
